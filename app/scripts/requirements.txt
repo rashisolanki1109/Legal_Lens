@@ -1,0 +1,8 @@
+sentence-transformers==2.2.2
+PyPDF2==3.0.1
+numpy
+torch
+transformers
+
+# Pin a compatible huggingface_hub version (provides `cached_download`)
+huggingface_hub==0.12.0
